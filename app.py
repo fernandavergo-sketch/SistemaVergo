@@ -7,7 +7,7 @@ st.subheader("Bem-vindo(a) à minha página pessoal")
 
 st.header("Sobre mim")
 
-st.image("eu.png", width=250)
+st.image("eu.jpeg", width=250)
 
 st.write("""
 Olá! Meu nome é Fernanda e sou estudante do curso Técnico em Informática.
