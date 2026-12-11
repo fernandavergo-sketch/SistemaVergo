@@ -1,35 +1,33 @@
 import streamlit as st
 
-st.set_page_config(page_title="Portfólio - Fernanda Vergo", page_icon="💻")
+st.set_page_config(page_title="Portfólio - Fernanda Vergo")
 
-st.title("💻 Portfólio Tech - Fernanda Vergo")
-st.subheader("Bem-vindo(a) à minha página pessoal!")
+st.title("Portfólio Tech - Fernanda Vergo")
+st.subheader("Bem-vindo(a) à minha página pessoal")
 
 st.header("Sobre mim")
 
-st.image("foto.png", width=250)
+st.image("eu.png", width=250)
 
 st.write("""
 Olá! Meu nome é Fernanda e sou estudante do curso Técnico em Informática.
-Desde que comecei a estudar tecnologia, descobri uma grande paixão por entender como os sistemas funcionam por trás das telas.
-Gosto muito de resolver problemas através da lógica de programação e criar soluções práticas para o dia a dia.
-Atualmente, estou focada em aprimorar meus conhecimentos em desenvolvimento web, Python e bancos de dados.
-Meu objetivo é continuar evoluindo na área de TI, participar de projetos desafiadores e construir uma carreira sólida como desenvolvedora.
+Meu foco nunca foi informática, mas durante o ensino médio técnico aprendi diversas coisas importantes e que com certeza irão me ajudar no futuro, independente da minha carreira. 
+A tecnologia e habilidades com informática estão se tornando cada vez mais necessárias em nossas vidas e ter um preparo bom para enfrentar essas mudanças facilita de mais.
 """)
 
 st.divider()
 
 st.header("Minha formação")
 
-st.write("**Curso:** Técnico em Informática")
-st.write("**Instituição de ensino:** Instituto Federal (IFMS) / Escola Técnica")
-st.write("**Período atual:** 2º Semestre")
+st.write("Curso: Técnico em Informática")
+st.write("Instituição de ensino: Instituto Federal do Mato Grosso do Sul (IFMS) - Campus Ponta Porã")
+st.write("Período atual: 6º Semestre")
 
-st.write("**Disciplinas favoritas:**")
+st.write("Disciplinas favoritas:")
 st.markdown("""
-* Lógica de Programação e Algoritmos
-* Desenvolvimento Web e Frameworks
-* Banco de Dados
+* Química
+* Biologia
+* Sociologia
 """)
 
 st.divider()
@@ -41,7 +39,7 @@ col1, col2 = st.columns(2)
 with col1:
     st.subheader("Conhecimentos Técnicos")
     st.markdown("""
-    * Programação em Python e Java
+    * Programação JavaScript
     * Criação de páginas com HTML, CSS e Streamlit
     * Versionamento de código com Git e GitHub
     """)
@@ -49,14 +47,14 @@ with col1:
 with col2:
     st.subheader("Hobbies e Atividades")
     st.markdown("""
-    * Explorar novas ferramentas de tecnologia
-    * Ouvir música enquanto programo
-    * Jogos digitais e resolução de quebra-cabeças
+    * Cozinhar
+    * Ouvir música
+    * Assistir séries e filmes
     """)
 
 st.subheader("Área de atuação desejada")
 st.write("""
-Gostaria de trabalhar na área de **Desenvolvimento de Software (Full Stack)**, pois tenho interesse tanto na criação de interfaces intuitivas para os usuários quanto na construção da lógica e estrutura de dados no servidor.
+Gostaria de trabalhar na área da saúde, ser médica cirurgiã.
 """)
 
 st.divider()
