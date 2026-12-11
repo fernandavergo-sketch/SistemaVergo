@@ -7,11 +7,7 @@ st.subheader("Bem-vindo(a) à minha página pessoal!")
 
 st.header("Sobre mim")
 
-st.image(
-    "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?w=800",
-    caption="Desenvolvimento e Tecnologia",
-    use_container_width=True
-)
+st.image("foto.png", width=250)
 
 st.write("""
 Olá! Meu nome é Fernanda e sou estudante do curso Técnico em Informática.
